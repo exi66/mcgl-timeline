@@ -1,3 +1,4 @@
+import { ScrollArea as ScrollAreaPrimitive } from '@base-ui/react/scroll-area';
 import { useCallback, useImperativeHandle, useRef, useState, type Ref } from 'react';
 import { ScrollArea, ScrollBar } from '@/components/ui/scroll-area';
 import type { Lane } from '@/lib/data';
@@ -93,9 +94,10 @@ export function TimelineView({ periods, events, lanes, selected, onSelect, ref, 
         className="min-w-0 flex-1 cursor-grab select-none [&>[data-slot=scroll-area-viewport]]:overscroll-contain"
         {...drag}
       >
-        <div
+        {/* Content tells the scrollbar that the width changed: without it the bar stays after zooming to fit. */}
+        <ScrollAreaPrimitive.Content
           className={cn('relative flex h-full touch-pan-x flex-col overflow-hidden', !fitted && 'pb-2.5')}
-          style={{ width: fitted ? '100%' : width }}
+          style={{ width: fitted ? '100%' : width, minWidth: 0 }}
         >
           <PeriodBands periods={periods} position={position} />
           <PeriodNames periods={periods} position={position} selected={selected} onSelect={onSelect} />
@@ -104,7 +106,7 @@ export function TimelineView({ periods, events, lanes, selected, onSelect, ref, 
             <Flags packed={packed} row={row} selected={selected} scale={scale} width={width} onSelect={onSelect} />
           </div>
           <Axis origin={origin} months={months} scale={scale} />
-        </div>
+        </ScrollAreaPrimitive.Content>
         <ScrollBar orientation="horizontal" />
       </ScrollArea>
     </section>
