@@ -14,7 +14,8 @@ interface Props {
   onSelect: (id: string) => void;
 }
 
-const arrow = 'absolute top-1/2 -translate-y-1/2 bg-background';
+// Centred without `translate`: the press effect of the button sets it and would move the arrow from under the pointer.
+const arrow = 'absolute inset-y-0 my-auto bg-background';
 
 /** The card of the open slide with the arrows to its neighbours. */
 export function SlideView({ slide, previous, next, onSelect }: Props) {
