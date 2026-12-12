@@ -1,0 +1,26 @@
+{
+  "milestone": {
+    "title": "Событие",
+    "color": "oklch(0.68 0.19 25)"
+  },
+  "update": {
+    "title": "Обновление",
+    "color": "oklch(0.66 0.17 255)"
+  },
+  "server": {
+    "title": "Сервер",
+    "color": "oklch(0.7 0.17 150)"
+  },
+  "change": {
+    "title": "Изменение",
+    "color": "oklch(0.75 0.16 75)"
+  },
+  "event": {
+    "title": "Ивент",
+    "color": "oklch(0.66 0.21 330)"
+  },
+  "other": {
+    "title": "Прочее",
+    "color": "oklch(0.72 0.11 200)"
+  }
+}

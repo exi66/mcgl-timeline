@@ -207,22 +207,6 @@
     animation: none;
     }
 }
-/* Event texts come from the sheet as HTML. */
-.event-text a {
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.event-text ul {
-  list-style: disc;
-  padding-left: 1.25rem;
-}
-
-/* Lists carry their own line breaks. */
-.event-text ul > br {
-  display: none;
-}
-
 /* Native scrollbars of the timeline follow the theme. */
 .dark {
   color-scheme: dark;

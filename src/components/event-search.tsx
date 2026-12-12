@@ -42,7 +42,8 @@ export function EventSearch({ events, onSelect, ref }: Props) {
       (e) =>
         !inHeadline.includes(e) &&
         (e.text ?? '')
-          .replace(/<[^>]*>/g, ' ')
+          // Link targets and escapes are not part of what one reads.
+          .replace(/\]\([^)]*\)|[\\[]/g, '')
           .toLowerCase()
           .includes(needle),
     );

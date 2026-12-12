@@ -1,18 +1,9 @@
-import { useMemo } from 'react';
-import DOMPurify from 'dompurify';
 import { useTranslation } from 'react-i18next';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import type { Slide, TimelineData } from '@/lib/schema';
 import { cn } from '@/lib/utils';
 import { Hint } from '@/components/hint';
-
-DOMPurify.addHook('afterSanitizeAttributes', (node) => {
-  if (node.tagName === 'A') {
-    node.setAttribute('target', '_blank');
-    node.setAttribute('rel', 'noopener');
-  }
-  if (node.tagName === 'IMG') node.setAttribute('loading', 'lazy');
-});
+import { Prose, TextLink } from '@/components/markdown';
 
 const youtubeId = (url: string) => /(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/.exec(url)?.[1];
 
@@ -21,7 +12,6 @@ const clanIcon = (name: string) => `https://forum.minecraft-galaxy.ru/clans-ico/
 
 export function EventCard({ slide, groups }: { slide: Slide; groups: TimelineData['groups'] }) {
   const { t, i18n } = useTranslation();
-  const html = useMemo(() => DOMPurify.sanitize((slide.text ?? '').replace(/\n/g, '<br>')), [slide]);
   const { src, alt, caption, credit } = slide.media ?? {};
   const video = src && youtubeId(src);
 
@@ -54,9 +44,9 @@ export function EventCard({ slide, groups }: { slide: Slide; groups: TimelineDat
               {!video && (
                 <>
                   {(caption || credit) && ' · '}
-                  <a href={src} target="_blank" rel="noopener" className="underline underline-offset-4">
+                  <TextLink href={src} className="font-normal text-muted-foreground">
                     {t('card.source')}
-                  </a>
+                  </TextLink>
                 </>
               )}
             </figcaption>
@@ -74,11 +64,11 @@ export function EventCard({ slide, groups }: { slide: Slide; groups: TimelineDat
             )}
             <h2 className="text-2xl font-bold md:text-3xl">{slide.title}</h2>
           </header>
-          {html && <div className="event-text text-sm leading-relaxed" dangerouslySetInnerHTML={{ __html: html }} />}
+          {slide.text && <Prose>{slide.text}</Prose>}
           {slide.url && (
-            <a href={slide.url} target="_blank" rel="noopener" className="w-fit text-sm underline underline-offset-4">
+            <TextLink href={slide.url} className="w-fit text-sm">
               {t('card.more')}
-            </a>
+            </TextLink>
           )}
           {slide.clans?.map(({ title, list }) => (
             <section key={title} className="flex flex-col gap-2">

@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { MIN_FLAG, packLane, shareRows, toMonths } from '../src/lib/layout';
 import { dataSchema } from '../src/lib/schema';
-import raw from '../src/data/timeline.json';
+import { content } from '../src/lib/content';
 
 describe('timeline data', () => {
-  const { title, groups, periods, events } = dataSchema.parse(raw);
+  const { title, groups, periods, events } = dataSchema.parse(content);
   const all = [title, ...periods, ...events];
 
   it('has unique ids', () => {
@@ -25,10 +25,8 @@ describe('timeline data', () => {
     }
   });
 
-  it('is sorted by date and no range ends before it starts', () => {
+  it('has no range that ends before it starts', () => {
     for (const list of [periods, events]) {
-      const dates = list.map((e) => e.date);
-      expect(dates).toEqual([...dates].sort());
       expect(list.filter((e) => e.end && e.end < e.date)).toEqual([]);
     }
   });

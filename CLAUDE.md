@@ -14,12 +14,16 @@ Check every change with `pnpm lint && pnpm format:check && pnpm typecheck && pnp
 
 ## Data
 
-- `src/data/timeline.json` is the only source of the events (the old Google sheet is no longer read). Its format is the
-  strict zod schema in `src/lib/schema.ts`; `test/timeline.test.ts` checks ids, order, ranges and images.
-- `id` is part of the public link (`#<group>-<id>`, `lib/links.ts`; old `#event-<id>` links still open): never change
-  existing ones.
-- `periods` are drawn as bands behind the lanes; `group` of an event is a key of `groups` (the lane: title and colour, content and not UI text). Group ids are part of the
-  links too.
+- `src/content/` is the only source: one Markdown file per slide (`events/`, `periods/`, `title.md`) plus
+  `groups.json`. The `slides` plugin in `vite.config.ts` parses frontmatter and the `# Title` line at build time,
+  `lib/content.ts` collects the files, the strict zod schema in `lib/schema.ts` validates them; `test/timeline.test.ts`
+  checks ids, ranges and images.
+- The file name is the id and part of the public link (`#<group>-<id>`, `lib/links.ts`; old `#event-<id>` links still
+  open): never rename a file. Group ids are part of the links too.
+- `periods` are drawn as bands behind the lanes; `group` of an event is a key of `groups` (the lane: title and colour,
+  content and not UI text).
+- Texts are Markdown rendered by `components/markdown.tsx` with the shadcn typography classes; raw HTML is not parsed.
+  Do not add CSS for them.
 
 ## View
 

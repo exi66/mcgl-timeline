@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { findByHash, hashOf } from '../src/lib/links';
 import { dataSchema, type Slide } from '../src/lib/schema';
-import raw from '../src/data/timeline.json';
+import { content } from '../src/lib/content';
 
 describe('links', () => {
-  const { title, periods, events } = dataSchema.parse(raw);
+  const { title, periods, events } = dataSchema.parse(content);
   const slides: Slide[] = [title, ...periods, ...events];
   const bySlug = (id: string) => slides.find((s) => s.id === id)!;
 

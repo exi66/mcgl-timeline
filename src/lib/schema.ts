@@ -1,13 +1,13 @@
 import * as z from 'zod';
 
-// The format of src/data/timeline.json, the only source of the events. Strict, so that typos are caught by tests.
+// The format of the slides in src/content (see lib/content.ts). Strict, so that typos are caught by tests.
 const id = z.string().regex(/^[a-z0-9_-]+$/);
 const date = z.iso.date();
 
 const content = {
   id,
   title: z.string().min(1),
-  /** HTML: links and lists. A line break is a line break. */
+  /** Markdown. */
   text: z.string().optional(),
   /** "Подробнее" link. */
   url: z.url().optional(),
@@ -36,7 +36,7 @@ const dated = { ...content, date, end: date.optional(), color: z.string().option
 
 export const dataSchema = z.strictObject({
   title: z.strictObject(content),
-  /** The lanes, in this order. The key is what `group` of an event refers to; it is also part of its link. */
+  /** The lanes (src/content/groups.json), in this order. The key is what `group` of an event refers to; it is also part of its link. */
   groups: z.record(id, z.strictObject({ title: z.string().min(1), color: z.string() })),
   periods: z.array(z.strictObject(dated)),
   events: z.array(z.strictObject({ ...dated, group: z.string().min(1) })),

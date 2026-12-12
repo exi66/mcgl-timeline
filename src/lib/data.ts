@@ -1,6 +1,6 @@
-/** The content of src/data/timeline.json, parsed once, and the views of it that the app needs. */
+/** The content of src/content, validated once, and the views of it that the app needs. */
 import { dataSchema, type Slide, type TimelineData, type TimelineEvent } from '@/lib/schema';
-import raw from '@/data/timeline.json';
+import { content } from '@/lib/content';
 
 export interface Lane {
   id: string;
@@ -9,7 +9,7 @@ export interface Lane {
   events: TimelineEvent[];
 }
 
-const data: TimelineData = dataSchema.parse(raw);
+const data: TimelineData = dataSchema.parse(content);
 export const { title, groups, periods, events } = data;
 
 /** Periods and events together, by date. */

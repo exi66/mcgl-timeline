@@ -17,26 +17,35 @@
 
 ## Как добавить событие
 
-Все события лежат в [src/data/timeline.json](src/data/timeline.json). Добавьте запись в `events` (по порядку дат):
+Каждое событие — это файл в [src/content/events](src/content/events). Имя файла станет адресом:
+`novoe-sobytie.md` откроется по ссылке `#<group>-novoe-sobytie`.
 
-```json
-{
-  "id": "novoe-sobytie",
-  "date": "2021-03-15",
-  "title": "Новое событие",
-  "group": "event",
-  "text": "Описание. Можно использовать <a href=\"https://minecraft-galaxy.ru/\">ссылки</a> и списки.",
-  "url": "https://forum.minecraft-galaxy.ru/",
-  "media": { "src": "images/time/kartinka.jpg", "alt": "Что на картинке", "credit": "by автор" }
-}
+```md
+---
+date: 2021-03-15
+group: event
+url: https://forum.minecraft-galaxy.ru/
+media:
+  src: images/time/kartinka.jpg
+  alt: Что на картинке
+  credit: by автор
+---
+
+# Новое событие
+
+Описание в Markdown: [ссылки](https://minecraft-galaxy.ru/) и списки.
+
+- первое
+- второе
 ```
 
-Обязательны `id` (латиница, цифры, дефис; не повторяется и не меняется — он в ссылке на событие (`#<group>-<id>`)), `date`,
-`title` и `group`. `group` — это id дорожки из `groups`; там же задаются её название и цвет (порядок в `groups` — порядок дорожек на
-шкале). Отдельному событию можно дать свой `color`. Периоды на фоне шкалы — в `periods`, там вместо `group` указывают `end`.
-Картинки кладите в `public/images/time/`, вместо картинки можно дать ссылку на YouTube.
+- Обязательны `date`, `group` и заголовок `# …`. Имя файла — латиницей, цифрами и дефисом; не меняйте его, оно в ссылке.
+- `group` — ключ из [groups.json](src/content/groups.json): там название и цвет дорожки, порядок ключей — порядок
+  дорожек. Отдельному событию можно дать свой `color`.
+- Периоды на фоне шкалы лежат в `src/content/periods`: вместо `group` у них `end`. Главный слайд — `src/content/title.md`.
+- `url` — ссылка «Подробнее». Картинки кладите в `public/images/time/`, вместо картинки можно дать ссылку на YouTube.
 
-`pnpm test` проверит файл: опечатки в полях, даты, порядок, повторы `id` и отсутствующие картинки.
+`pnpm test` проверит файлы: опечатки в полях, даты, имена и отсутствующие картинки.
 
 ## Разработка
 
