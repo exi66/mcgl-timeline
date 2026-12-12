@@ -32,8 +32,8 @@ export default function App() {
   const { selected, slide, previous, next, select } = useSelectedSlide(showLaneOf);
 
   useEffect(() => {
-    document.title = t('app.title');
-  }, [t]);
+    document.title = slide.id === title.id ? t('app.title') : `${t('app.title')} - ${slide.title}`;
+  }, [t, slide]);
 
   // The title slide has no date: the timeline goes back to its beginning with it.
   useEffect(() => {
