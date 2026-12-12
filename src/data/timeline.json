@@ -1,0 +1,1502 @@
+{
+  "title": {
+    "id": "istoriya-galaktiki",
+    "title": "История Галактики",
+    "text": "Это история поистине уникального игрового проекта <a href=\"https://minecraft-galaxy.ru/\">MCGL</a>. Если у вас имеются какие-либо дополнения по описанным здесь событиям или вам известны отсутвующие здесь глобальные мероприятия — воспользуйтесь <a href=\"https://forms.gle/iV22d1ZnGQ9P1nAk8\" target=\"_blank\">формой</a>.",
+    "media": {
+      "src": "images/time/2021.jpg",
+      "alt": "Фотомозаика 2021",
+      "credit": "by 666"
+    }
+  },
+  "groups": {
+    "milestone": {
+      "title": "Событие",
+      "color": "oklch(0.68 0.19 25)"
+    },
+    "update": {
+      "title": "Обновление",
+      "color": "oklch(0.66 0.17 255)"
+    },
+    "server": {
+      "title": "Сервер",
+      "color": "oklch(0.7 0.17 150)"
+    },
+    "change": {
+      "title": "Изменение",
+      "color": "oklch(0.75 0.16 75)"
+    },
+    "event": {
+      "title": "Ивент",
+      "color": "oklch(0.66 0.21 330)"
+    },
+    "other": {
+      "title": "Прочее",
+      "color": "oklch(0.72 0.11 200)"
+    }
+  },
+  "periods": [
+    {
+      "id": "hiasm",
+      "date": "2010-09-21",
+      "end": "2011-02-05",
+      "title": "hiasm",
+      "color": "hsl(191 66% 46%)",
+      "text": "Один из многих самых простых локальных игровых серверов новой, многообещающей игры Minecraft.",
+      "media": {
+        "src": "images/time/Вид с высоты.jpg",
+        "alt": "Вид с высоты",
+        "credit": "by admin"
+      }
+    },
+    {
+      "id": "lampovyy-period",
+      "date": "2011-02-05",
+      "end": "2012-01-26",
+      "title": "Ламповый период",
+      "color": "hsl(236 66% 46%)",
+      "text": "В этот промежуток проект имел все еще очень локальный характер, что отражалось во всем: тесное, сплоченное коммюнити, частые минии-ивенты, активность администрации в игровом процессе и т.д. Появлялись первые крупные обновления, которые формировали лицо проекта, и, куда же без них, появлялись первые дюпы и ошибки. Проходили первые крупные холливары между образованными игроками кланами.",
+      "media": {
+        "src": "images/time/nyan_admin.jpg",
+        "alt": "Ня админ",
+        "credit": "by petrocan"
+      }
+    },
+    {
+      "id": "pre-galaxy",
+      "date": "2012-01-26",
+      "end": "2013-08-15",
+      "title": "Pre-Galaxy",
+      "color": "hsl(146 66% 46%)",
+      "text": "Период, характеризующийся дружеской обстановкой на всем проекте, активными холливарами и стычками кланов, вынужденным постепенным отдалением администрации от игроков и становлением проекта самостоятельной единицей.",
+      "media": {
+        "src": "images/time/mega_paty.jpg",
+        "alt": "Открытие сервера Clans",
+        "credit": "by TheHive"
+      },
+      "clans": [
+        {
+          "title": "Активные кланы",
+          "list": [
+            {
+              "name": "MARVEL",
+              "id": 23
+            },
+            {
+              "name": "NeGaTiVe",
+              "id": 5
+            },
+            {
+              "name": "Eternity",
+              "id": 136
+            },
+            {
+              "name": "PK-Players"
+            },
+            {
+              "name": "ARMADA",
+              "id": 17
+            },
+            {
+              "name": "Hunters",
+              "id": 25
+            },
+            {
+              "name": "NeverClan",
+              "id": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy",
+      "date": "2013-08-15",
+      "end": "2015-08-28",
+      "title": "Galaxy",
+      "color": "hsl(213 66% 46%)",
+      "text": "Отдаление администрации от игроков, связанное с большим притоком новых пользователей, перешло в свою окончательную форму. Новый клановые мероприятия — сражения за крепость.",
+      "media": {
+        "src": "images/time/К_штурму_готовы.jpg",
+        "alt": "Первая крепость",
+        "credit": "by admin"
+      },
+      "clans": [
+        {
+          "title": "Активные кланы",
+          "list": [
+            {
+              "name": "Revenant",
+              "id": 542
+            },
+            {
+              "name": "Reloaded",
+              "id": 195
+            },
+            {
+              "name": "Red Legion",
+              "id": 1738
+            },
+            {
+              "name": "Alpha Centauri",
+              "id": 891
+            },
+            {
+              "name": "Storm",
+              "id": 991
+            },
+            {
+              "name": "Project.Spatium",
+              "id": 19
+            },
+            {
+              "name": "NeGaTiVe",
+              "id": 5
+            },
+            {
+              "name": "TheFreezed",
+              "id": 117
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "post-galaxy",
+      "date": "2015-08-28",
+      "end": "2018-05-01",
+      "title": "Post-Galaxy",
+      "color": "hsl(169 66% 46%)",
+      "text": "В этом промежутке администрация стала пожимать первые плоды своего раннего подхода к разработке. Почти весь этот период посвещен исправлению ошибок. Заметное снижение онлайна. В холиварах настала эпоха крупных союзов.",
+      "media": {
+        "src": "images/time/7ЛЕТ.jpg",
+        "alt": "Поздравление проекта с днём рождения от крупнейшего союза кланов",
+        "credit": "by SindiBaid"
+      },
+      "clans": [
+        {
+          "title": "Активные кланы первой половины периода",
+          "list": [
+            {
+              "name": "Battle Axes",
+              "id": 273
+            },
+            {
+              "name": "additional_LSS",
+              "id": 360
+            },
+            {
+              "name": "Frozen Throne",
+              "id": 2039
+            },
+            {
+              "name": "BlackMasters",
+              "id": 686
+            },
+            {
+              "name": "WIKINGI",
+              "id": 1926
+            },
+            {
+              "name": "Desperado",
+              "id": 1976
+            },
+            {
+              "name": "VIRTUS.PRO",
+              "id": 1605
+            },
+            {
+              "name": "Revenant",
+              "id": 542
+            },
+            {
+              "name": "Reloaded",
+              "id": 195
+            },
+            {
+              "name": "TRoN",
+              "id": 786
+            },
+            {
+              "name": "Alpha Centauri",
+              "id": 891
+            },
+            {
+              "name": "Storm",
+              "id": 991
+            },
+            {
+              "name": "TheRegents",
+              "id": 2163
+            },
+            {
+              "name": "Ventris",
+              "id": 1069
+            },
+            {
+              "name": "Anomality",
+              "id": 858
+            },
+            {
+              "name": "Evil Empire"
+            }
+          ]
+        },
+        {
+          "title": "Активные кланы второй половины",
+          "list": [
+            {
+              "name": "Battle Axes",
+              "id": 273
+            },
+            {
+              "name": "Flowering Chaos",
+              "id": 2066
+            },
+            {
+              "name": "TRIADA",
+              "id": 2142
+            },
+            {
+              "name": "Alliance",
+              "id": 1857
+            },
+            {
+              "name": "Mafia",
+              "id": 679
+            },
+            {
+              "name": "Povaryata",
+              "id": 2064
+            },
+            {
+              "name": "TRoN",
+              "id": 786
+            },
+            {
+              "name": "Storm",
+              "id": 991
+            },
+            {
+              "name": "TheRegents",
+              "id": 2163
+            },
+            {
+              "name": "Kingsman",
+              "id": 1810
+            },
+            {
+              "name": "OrdenChaos",
+              "id": 982
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "new",
+      "date": "2018-05-01",
+      "end": "2020-12-31",
+      "title": "New",
+      "color": "hsl(11 66% 46%)",
+      "text": "Так как это текущий, незаконченный этап, довольно сложно полноценно оценить его. Первую его половину можно назвать застоем: было анонсированно много изменений, но никаких видимых движений в их сторону предпринято так и не было. Остается только ждать изменение PvP, энергетики, работу над привлечением новой аудитории.",
+      "media": {
+        "src": "images/time/Вид_с_боку.jpg",
+        "alt": "День рождения проекта",
+        "credit": "by admin"
+      },
+      "clans": [
+        {
+          "title": "Активные кланы",
+          "list": [
+            {
+              "name": "OrdenChaos",
+              "id": 982
+            },
+            {
+              "name": "Alliance",
+              "id": 1857
+            },
+            {
+              "name": "Haunted Family",
+              "id": 2012
+            },
+            {
+              "name": "Hell",
+              "id": 2195
+            },
+            {
+              "name": "TRoN",
+              "id": 786
+            },
+            {
+              "name": "Storm",
+              "id": 991
+            },
+            {
+              "name": "TheRegents",
+              "id": 2163
+            },
+            {
+              "name": "Alpha Centauri",
+              "id": 891
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "otkrytie",
+      "date": "2010-09-21",
+      "title": "Открытие",
+      "group": "milestone",
+      "text": "В тот день никто себе и представить не мог, что обычная тема на форуме визуальной серды программирования породит такой уникальный самостоятельный проект.",
+      "url": "https://forum.hiasm.com/topic/55228",
+      "media": {
+        "src": "images/time/2011.jpg",
+        "alt": "Один из ранних скриншотов",
+        "credit": "by Tarkitan"
+      }
+    },
+    {
+      "id": "mc-forum",
+      "date": "2011-02-05",
+      "title": "mc-forum",
+      "group": "milestone",
+      "text": "Частичное отделение от хиасма путем создания поддомена mc-forum."
+    },
+    {
+      "id": "novye-bloki",
+      "date": "2011-02-17",
+      "title": "Новые блоки",
+      "group": "update",
+      "text": "Добавили первые уникальные блоки и механики взаимодействия с ними: \n<ul>\n<li>Плазма</li>\n<li>Нефть</li>\n<li>Блок строитель</li>\n<li>Ажурный камень</li>\n<li>Счетчик</li>\n<li>Ядерный ТНТ</li>\n<li>Уран</li>\n<li>Биржа</li>\n<li>Мрамор</li>\n</ul>",
+      "media": {
+        "src": "images/time/Uranovyi_vopros.jpg",
+        "alt": "Урановый вопрос",
+        "credit": "by RALF45"
+      }
+    },
+    {
+      "id": "npc",
+      "date": "2011-03-14",
+      "title": "NPC",
+      "group": "update",
+      "text": "Были добавлены озорная Яна и ее верный спутник Портал, которые быстро полюбились игрокам и стали талисманами проекта.",
+      "media": {
+        "src": "images/time/died_portal.jpg",
+        "alt": "Портала убили",
+        "credit": "by petrocan"
+      }
+    },
+    {
+      "id": "sistema-pozhertvovaniy",
+      "date": "2011-03-19",
+      "title": "Система пожертвований",
+      "group": "update",
+      "text": "Была добавлена валюта и привилегия, предназначенные для вознаграждения поддерживающих проект игроков.",
+      "media": {
+        "src": "images/time/Vitek.jpg",
+        "alt": "Бомж",
+        "credit": "by anton80"
+      }
+    },
+    {
+      "id": "main",
+      "date": "2011-03-19",
+      "title": "Main",
+      "group": "server",
+      "text": "С изменением системы пожертвования появился и первый север для VIP-игроков. Помимо открытия сервера было принято решение отказаться от механики вайпов.",
+      "media": {
+        "src": "images/time/spawn.jpg",
+        "alt": "Старый спавн",
+        "credit": "by petrocan"
+      }
+    },
+    {
+      "id": "yadernaya-energetika",
+      "date": "2011-05-20",
+      "title": "Ядерная энергетика",
+      "group": "update",
+      "text": "Появились первые многоблочные структуры ядерной энергетики: урановая фабрика, телепорт, барьер.",
+      "media": {
+        "src": "images/time/nucler.jpg",
+        "alt": "Уранка",
+        "credit": "by D1zg"
+      }
+    },
+    {
+      "id": "premium",
+      "date": "2011-05-23",
+      "title": "Premium",
+      "group": "update",
+      "text": "Новая временная привелегия, требующая постоянного пополения счета для ее продления."
+    },
+    {
+      "id": "klanova-sistema",
+      "date": "2011-06-06",
+      "title": "Кланова система",
+      "group": "update",
+      "text": "Добавлены первые ступени клановой системы.",
+      "media": {
+        "src": "images/time/kdLiqWIpO5.png",
+        "credit": "by KeMpErOK"
+      }
+    },
+    {
+      "id": "build",
+      "date": "2011-06-17",
+      "title": "Build",
+      "group": "server",
+      "text": "Многочисленные случаи выноса ресурсов из гринзоны потребовали ее переноса на отдельный, пока что еще не сервер, подмир — Build.",
+      "media": {
+        "src": "images/time/GreenGate.jpg",
+        "alt": "Зеленая зона",
+        "credit": "by petrocan"
+      }
+    },
+    {
+      "id": "professii",
+      "date": "2011-07-05",
+      "title": "Профессии",
+      "group": "update",
+      "text": "Добавлены первые профессии: строитель и инженер, позже к ним присоединились остальные.",
+      "media": {
+        "src": "https://www.youtube.com/watch?v=ccogJZxl2W8",
+        "alt": "Дрон инженера"
+      }
+    },
+    {
+      "id": "klanovye-miry",
+      "date": "2011-07-24",
+      "title": "Клановые миры",
+      "group": "update",
+      "text": "Была добавлена возможно арендовать индивидуальные миры для кланов."
+    },
+    {
+      "id": "bak",
+      "date": "2011-10-26",
+      "title": "БАК",
+      "group": "update",
+      "text": "Добавлена новая конструкция ядерной энергетики — большой адронный коллайдер.\nСтоит отметить, что первоначально БАК мог выдавать золотые, железные и алмазные блоки.",
+      "media": {
+        "src": "images/time/BAK.jpg",
+        "alt": "БАК",
+        "credit": "by D1zg"
+      }
+    },
+    {
+      "id": "snizhenie-koefficienta-prokachki",
+      "date": "2011-11-02",
+      "title": "Снижение коэффициента прокачки",
+      "group": "change",
+      "text": "По многочисленным просьбам кол-во опыта для 20 уровня снизили с 187 579 до 147 789."
+    },
+    {
+      "id": "novye-vozmozhnosti-inventarya",
+      "date": "2011-11-16",
+      "title": "Новые возможности инвентаря",
+      "group": "update",
+      "text": "Добавлены слоты под сумку, вторая рука, слоты для украшений."
+    },
+    {
+      "id": "novyy-god",
+      "date": "2011-12-31",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Во второй Новый Год проекта раздавали gold всем присутствующим в игре за этот день.",
+      "media": {
+        "src": "images/time/New_year.jpg",
+        "alt": "Новый год",
+        "credit": "by petrocan"
+      }
+    },
+    {
+      "id": "snizhenie-shansov-bak",
+      "date": "2012-01-06",
+      "title": "Снижение шансов БАК",
+      "group": "change",
+      "text": "Из-за перенасыщения ресурсами шанс появления каждого из ресурсов снизили."
+    },
+    {
+      "id": "rekord-onlayna-1150",
+      "date": "2012-01-19",
+      "title": "Рекорд онлайна: 1150",
+      "group": "other"
+    },
+    {
+      "id": "minecraft-galaxy",
+      "date": "2012-01-26",
+      "title": "minecraft-galaxy",
+      "group": "milestone",
+      "text": "Новый домен minecraft-galaxy.ru"
+    },
+    {
+      "id": "rookie",
+      "date": "2012-02-03",
+      "title": "Rookie",
+      "group": "server",
+      "text": "Новый сервер Rookie с ориентиром на новичков."
+    },
+    {
+      "id": "newbie",
+      "date": "2012-02-16",
+      "title": "Newbie",
+      "group": "server",
+      "text": "Еще один сервер с ориентиром на новичков."
+    },
+    {
+      "id": "clans",
+      "date": "2012-02-22",
+      "title": "Clans",
+      "group": "server",
+      "text": "Сервер с ориентиром на клановые мероприятия."
+    },
+    {
+      "id": "rekord-onlayna-1457",
+      "date": "2012-03-08",
+      "title": "Рекорд онлайна: 1457",
+      "group": "other"
+    },
+    {
+      "id": "pacific",
+      "date": "2012-03-30",
+      "title": "Pacific",
+      "group": "server",
+      "text": "Открыт новый сервер, обладающий следующими особенностями:\n<ul>\n<li>Мирная зона на всей территории карты</li>\n<li>Снижена втрое мощность взрыва криперов</li>\n<li>Запрещена установка объектов</li>\n<li>Магма испаряется на открытом воздухе</li>\n</ul>"
+    },
+    {
+      "id": "vampir",
+      "date": "2012-04-25",
+      "title": "Вампир",
+      "group": "update",
+      "text": "Добавлена новая раса и метательное оружие — топоры викинга."
+    },
+    {
+      "id": "enigma",
+      "date": "2012-05-31",
+      "title": "Enigma",
+      "group": "server",
+      "text": "Первый сервер, реализующий концепцию уникальных миров. Обладает уникальной генераций, ресурсами, флорой и фауной. Характерная черта — отсутсвия зон и форумной карты.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/17",
+      "media": {
+        "src": "images/time/kpacota.jpg",
+        "alt": "Пейзаж планеты Enigma",
+        "credit": "by a3xs"
+      }
+    },
+    {
+      "id": "globalnoe-izmenenie-bak",
+      "date": "2012-07-19",
+      "title": "Глобальное изменение БАК",
+      "group": "change",
+      "text": "Из БАКа убрана генерация всех ресурсов, кроме плутония и свинца.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/23"
+    },
+    {
+      "id": "pakety-obnovleniy",
+      "date": "2012-07-26",
+      "end": "2012-12-17",
+      "title": "Пакеты обновлений",
+      "group": "update",
+      "text": "В этот период вышло очень много изменений, некоторые из них:\n<ul>\n<li>Балансировки профессий</li>\n<li>3D маски и украшений</li>\n<li>Пакеты обновлений из ванильного майнкрафта</li>\n<li>Гравиперчатка</li>\n<li>Рефакторинг форума кланов</li>\n<li>Система автоматического удаления зон</li>\n<li>Множество мелких фиксов</li>\n</ul>"
+    },
+    {
+      "id": "farm",
+      "date": "2012-08-14",
+      "title": "Farm",
+      "group": "server",
+      "text": "Открытие сервера, тестирование системы <a href=\"https://forum.minecraft-galaxy.ru/wiki/213\" target=\"_blank\">метрополис</a>.",
+      "media": {
+        "src": "images/time/norm.jpg",
+        "alt": "Старый спавн сервера Farm",
+        "credit": "by 333"
+      }
+    },
+    {
+      "id": "obyazanosti-helpers",
+      "date": "2012-09-15",
+      "title": "Обязаности Helpers",
+      "group": "change",
+      "text": "Изменение приоритетов группы, появление правил и обязанностей."
+    },
+    {
+      "id": "rynok",
+      "date": "2012-12-19",
+      "title": "Рынок",
+      "group": "update",
+      "text": "Первые рынки на Farm и Novice.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/35",
+      "media": {
+        "src": "https://www.youtube.com/watch?v=nB5Rg8K68TE",
+        "alt": "Рынок"
+      }
+    },
+    {
+      "id": "konec-sveta",
+      "date": "2012-12-21",
+      "title": "Конец Света",
+      "group": "event",
+      "text": "Атака гигантов зомби на планеты.",
+      "media": {
+        "src": "images/time/Были времена..jpg",
+        "alt": "Гигант",
+        "credit": "by ANDROND"
+      }
+    },
+    {
+      "id": "novyy-god-2",
+      "date": "2012-12-28",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Атака гоблинов.",
+      "media": {
+        "src": "images/time/prazdnik_k_nam_prixodit.jpg",
+        "alt": "Новый год",
+        "credit": "by SMAEL"
+      }
+    },
+    {
+      "id": "otmena-zalivov",
+      "date": "2013-01-23",
+      "title": "Отмена заливов",
+      "group": "change",
+      "text": "По результатам <a href=\"https://forum.minecraft-galaxy.ru/topic/46440/0\" target=\"_blank\">голосования</a> на форуме заливы были отключены на всех серверах.",
+      "media": {
+        "src": "images/time/xmm.jpg",
+        "alt": "Залив",
+        "credit": "by oiki"
+      }
+    },
+    {
+      "id": "amfibiya",
+      "date": "2013-02-11",
+      "title": "Амфибия",
+      "group": "update",
+      "text": "Обновление включало в себя:\n<ul>\n<li>Новая раса</li>\n<li>Дроны</li>\n<li>Слет ларьков</li>\n<li>Озвучка NPC</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/38"
+    },
+    {
+      "id": "zakrytie-enigma",
+      "date": "2013-02-13",
+      "title": "Закрытие Enigma",
+      "group": "server",
+      "text": "Переработка сервера в связи с выходом амфибии."
+    },
+    {
+      "id": "prometeus",
+      "date": "2013-02-19",
+      "title": "Prometeus",
+      "group": "server",
+      "text": "Новый сервер с системой метрополиса для новичков с закрытым экспортом и импортом."
+    },
+    {
+      "id": "_8-marta",
+      "date": "2013-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "Венки, букеты и корзинки с цветами всем дамам!"
+    },
+    {
+      "id": "rekord-onlayna-1457-2",
+      "date": "2013-03-08",
+      "title": "Рекорд онлайна: 1457",
+      "group": "other"
+    },
+    {
+      "id": "almazishi",
+      "date": "2013-04-01",
+      "title": "Алмазиши",
+      "group": "event"
+    },
+    {
+      "id": "moderatory-foruma",
+      "date": "2013-05-26",
+      "title": "Модераторы форума",
+      "group": "update",
+      "text": "Создано сообщество для модерирования форума."
+    },
+    {
+      "id": "t-800",
+      "date": "2013-05-27",
+      "title": "Т-800",
+      "group": "update",
+      "text": "Помимо новой расы обновление включало в себя небольшие исправления.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/42",
+      "media": {
+        "src": "images/time/Модули для т800.jpg",
+        "alt": "Т800",
+        "credit": "by Steone"
+      }
+    },
+    {
+      "id": "kodeks-galaktiki",
+      "date": "2013-08-15",
+      "title": "Кодекс Галактики",
+      "group": "change",
+      "text": "Формирование окончательного вида правил сервера.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/44"
+    },
+    {
+      "id": "osennee-obnovlenie",
+      "date": "2013-09-12",
+      "title": "Осеннее обновление",
+      "group": "update",
+      "text": "<ul>\n<li>Переработка диалогов</li>\n<li>Новый лаунчер</li>\n<li>Блоки</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/45"
+    },
+    {
+      "id": "_30-uroven",
+      "date": "2013-10-02",
+      "title": "30 уровень",
+      "group": "milestone",
+      "text": "Первый 30 уровень в игре был достигнут игроком <a href=\"https://forum.minecraft-galaxy.ru/profilemain/58645\" target=\"_blank\">raduga</a>. В честь этого игрока был создать одноименный приз."
+    },
+    {
+      "id": "hellouin",
+      "date": "2013-10-31",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Из тыкв выпадали 3D украшения и маски.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/46"
+    },
+    {
+      "id": "novaya-enigma",
+      "date": "2013-11-13",
+      "title": "Новая Enigma",
+      "group": "server",
+      "text": "После долго перерыва Энигма накоец-то снова доступна для игры.\nПомимо открытия сервера обновление включало в себя:\n<ul>\n<li>Новая система установки зон</li>\n<li>Квестовая система</li>\n<li>Уровень клана</li>\n<li>Доработка рынка</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/47",
+      "media": {
+        "src": "images/time/spawn.jpg",
+        "alt": "Новый спавн сервера Enigma",
+        "credit": "by Lexa0555"
+      }
+    },
+    {
+      "id": "ispravlenie-oshibok",
+      "date": "2013-12-03",
+      "title": "Исправление ошибок",
+      "group": "update",
+      "url": "https://forum.minecraft-galaxy.ru/blog/48"
+    },
+    {
+      "id": "novyy-god-3",
+      "date": "2013-12-27",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "«‎‎Раз рука, два рука — лепим мы снеговика!!!»‎\nМногие считают Сражение со снеговиками наиболее удавшимся Новогодним событием, ведь именно тогда можно было получить так желаемую Лопату Деда Мороза.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/49",
+      "media": {
+        "src": "images/time/Still have New Year.jpg",
+        "alt": "Новый год",
+        "credit": "by LolZ544"
+      }
+    },
+    {
+      "id": "dyup",
+      "date": "2014-01-15",
+      "title": "Дюп",
+      "group": "milestone",
+      "text": "Массовый дюп на Farm вынудил администрацию провести откат с последующими санкциями.",
+      "url": "https://forum.minecraft-galaxy.ru/topic/77274/0"
+    },
+    {
+      "id": "forbes",
+      "date": "2014-02-22",
+      "title": "Forbes",
+      "group": "update",
+      "text": "Ввод Galaxy Forbes, способного приблизительно, относительно рыночных цен, оценит состояние игрока для формирования межгалактического топа.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/53"
+    },
+    {
+      "id": "test-zeus",
+      "date": "2014-03-01",
+      "title": "Тест Zeus",
+      "group": "server",
+      "text": "Продолжение идеи планеты с человеческим лицом. Система метрополиса получила новый инструмент регулирования заселенности планеты — арендная плана. \nПомимо этого сервер является продолжением идеи уникальности планет. Имеет свою особенную флору, фауну и среды обитания.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/54",
+      "media": {
+        "src": "images/time/EPOZFLCMk1.png",
+        "alt": "Бамбук",
+        "credit": "by helix"
+      }
+    },
+    {
+      "id": "_8-marta-2",
+      "date": "2014-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "Лучший подарок девушке — духи!\nВвели, многими не любимые из-за абьюза, духи."
+    },
+    {
+      "id": "skeletnaya-animaciya",
+      "date": "2014-03-31",
+      "title": "Скелетная анимация",
+      "group": "update",
+      "text": "Новый движок моделей, стандартизация игровых моделей под CraftStudio.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/55"
+    },
+    {
+      "id": "reyd-bossy",
+      "date": "2014-04-09",
+      "title": "Рейд боссы",
+      "group": "update",
+      "text": "Анонс мировых и локальных боссов. Ввод первого босса — Лавовый голем.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/57",
+      "media": {
+        "src": "images/time/B0lYbaRJzG.png",
+        "alt": "Лавовый голем"
+      }
+    },
+    {
+      "id": "zeus",
+      "date": "2014-04-19",
+      "title": "Zeus",
+      "group": "server",
+      "text": "Вместе с сервером был добавлен Торговец Gold.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/59"
+    },
+    {
+      "id": "pereosmyslenie-nano",
+      "date": "2014-05-16",
+      "title": "Переосмысление Nano",
+      "group": "server",
+      "text": "Новый спавн и концепция индустриального центра.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/61",
+      "media": {
+        "src": "images/time/IZ4pvkp9QH.png",
+        "alt": "Новый спавн сервера Nano"
+      }
+    },
+    {
+      "id": "fiks-parserov-karty",
+      "date": "2014-06-23",
+      "title": "Фикс парсеров карты",
+      "group": "change",
+      "text": "Из-за появление многочисленных абьюзеров отрытости форумной карты, было принято решение перенести отрисовку зон на сервер.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/62"
+    },
+    {
+      "id": "terraformer",
+      "date": "2014-07-20",
+      "title": "Терраформер",
+      "group": "update",
+      "text": "Новая многоблочная структура, позволяющая восстанавливать первоначальный ландшафт в чанке. Очевидное, на фоне введения новой структуры, прекращение предоставление услуг по вайпу городов.\nПомимо этого обновление включало в себя:\n<ul>\n<li>Переработка большинства имеющихся диалогов</li>\n<li>Доработка полигона</li>\n<li>Система квестов</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/63"
+    },
+    {
+      "id": "test-atlantida",
+      "date": "2014-08-28",
+      "title": "Тест Atlantida",
+      "group": "server",
+      "text": "Является аналогом Zeus, но с мирностью. Имеет уникальную генерацию мира с характерными летающими островами и большими водоемами, уникальных мобов.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/64",
+      "media": {
+        "src": "images/time/UtiCBZadyG.png",
+        "alt": "Летающие острова"
+      }
+    },
+    {
+      "id": "redizayn-foruma",
+      "date": "2014-09-27",
+      "title": "Редизайн форума",
+      "group": "change",
+      "text": "Редизайн главной страницы проекта в коричневых тонах. Многие до сих пор считают выбранную цветовую гамму очень спорной.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/65"
+    },
+    {
+      "id": "osennee-obnovlenie-2",
+      "date": "2014-10-10",
+      "title": "Осеннее обновление",
+      "group": "update",
+      "text": "<ul>\n<li>Судный день</li>\n<li>Ящики</li>\n<li>Новый движок перемещения игроков</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/66",
+      "media": {
+        "src": "images/time/qgAlM9fuaQ.png",
+        "alt": "Процесс тестирования обновлений",
+        "credit": "by helix"
+      }
+    },
+    {
+      "id": "hellouin-2",
+      "date": "2014-10-30",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Призрачные топоры.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/67",
+      "media": {
+        "src": "images/time/Hig3J4VJXb.png",
+        "alt": "Моб призрак"
+      }
+    },
+    {
+      "id": "novyy-god-4",
+      "date": "2014-12-30",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Первая битва со снежными големами.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/68",
+      "media": {
+        "src": "images/time/WdR8ZSRaT0.png",
+        "alt": "Моб ледяной голем"
+      }
+    },
+    {
+      "id": "rieltor",
+      "date": "2015-01-17",
+      "title": "Риелтор",
+      "group": "update",
+      "text": "Внутриигровой аукцион городов.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/71",
+      "media": {
+        "src": "images/time/sDel8mfpFn.png",
+        "alt": "Новый НПС"
+      }
+    },
+    {
+      "id": "otdelenie-helpers",
+      "date": "2015-01-21",
+      "title": "Отделение Helpers",
+      "group": "change",
+      "text": "В результате внутреннего конфликта и изменения системы мутов администрация перестает поддерживать сообщество Helpers.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/72"
+    },
+    {
+      "id": "den-svyatogo-valentina",
+      "date": "2015-02-14",
+      "title": "День Святого Валентина",
+      "group": "update",
+      "text": "Венера и валентинки. Вырази все свои чувства.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/73"
+    },
+    {
+      "id": "test-robota",
+      "date": "2015-02-14",
+      "title": "Тест Робота",
+      "group": "update",
+      "text": "Новый и в то же время первый регулярный мировой босс — робот.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/74",
+      "media": {
+        "src": "images/time/0bejIypU8w.jpg",
+        "alt": "Босс Робот"
+      }
+    },
+    {
+      "id": "_8-marta-3",
+      "date": "2015-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "Цветы у Портала."
+    },
+    {
+      "id": "krepost-clans",
+      "date": "2015-03-13",
+      "title": "Крепость Clans",
+      "group": "update",
+      "text": "Новая механика сражений кланов за владения бастионом. Пока без наград.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/75",
+      "media": {
+        "src": "images/time/SBORISHE_lalOK.jpg",
+        "alt": "Захват крепости",
+        "credit": "by Far4ik"
+      }
+    },
+    {
+      "id": "krepost-team",
+      "date": "2015-04-10",
+      "title": "Крепость Team",
+      "group": "update",
+      "text": "Новая механика сражений кланов за владения бастионом. Пока без наград.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/75",
+      "media": {
+        "src": "images/time/Горите.jpg",
+        "alt": "Первые крупные союзы кланов",
+        "credit": "by Akekvat"
+      }
+    },
+    {
+      "id": "mayskoe-obnovlenie",
+      "date": "2015-05-08",
+      "title": "Майское обновление",
+      "group": "update",
+      "text": "<ul>\n<li>Клановые союзы</li>\n<li>Интерфейсы</li>\n<li>Блоки</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/76"
+    },
+    {
+      "id": "topy-i-miry-256",
+      "date": "2015-06-05",
+      "title": "Топы и миры 256",
+      "group": "update",
+      "text": "<ul>\n<li>Банкир</li>\n<li>Лаборатория больше не тестовый сервер</li>\n<li>Новый движок миров</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/77"
+    },
+    {
+      "id": "hd-tekstury",
+      "date": "2015-07-27",
+      "title": "HD текстуры",
+      "group": "update",
+      "text": "Релиз HD официальных текстур.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/78",
+      "media": {
+        "src": "images/time/IEQysEfWP5.png",
+        "alt": "Презентация HD текстур"
+      }
+    },
+    {
+      "id": "preparaty",
+      "date": "2015-08-28",
+      "title": "Препараты",
+      "group": "update",
+      "text": "Давно обещанный аналог зельеварения из ванили. Баффы координально поменяли приоритеты на полях сражений.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/79"
+    },
+    {
+      "id": "hellouin-3",
+      "date": "2015-10-30",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Продолжает идею повторной эксплуатации предыдущих ивентов, на этот раз Призраки принесли косы, а Злые Тыквы свою статую. Надо ли говорить о том, что оружие с уроном больше тысячи вызвало бурление коммюнити и требовало изменений.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/80",
+      "media": {
+        "src": "images/time/Helloween.jpg",
+        "alt": "Фарм ивентовых предметов",
+        "credit": "by Rikkimaru"
+      }
+    },
+    {
+      "id": "nagrady-za-krepost",
+      "date": "2015-12-08",
+      "title": "Награды за крепость",
+      "group": "update",
+      "text": "После продолжительного общего тестирования крепостей были добавлены первые награды: клановые щиты и крепостные таблетки.\nПомимо наград обновление было направлено на исправление ошибок.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/81",
+      "media": {
+        "src": "images/time/RD_RV_LSS.jpg",
+        "alt": "Первые клановые щиты",
+        "credit": "by firal"
+      }
+    },
+    {
+      "id": "novyy-god-5",
+      "date": "2015-12-30",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Новогоднее событие Дружба с эльфами привнесло новый тип саммонов, дающих преимущество в сражении.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/82",
+      "media": {
+        "src": "images/time/среди_облаков.jpg",
+        "alt": "Новогодние эльфы",
+        "credit": "by Vault"
+      }
+    },
+    {
+      "id": "_8-marta-4",
+      "date": "2016-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "Минисобытие с русалками и статуэтами русалкок, пока что без кинжалов и диадем."
+    },
+    {
+      "id": "test-dragonnest",
+      "date": "2016-04-18",
+      "title": "Тест DragonNest",
+      "group": "server",
+      "text": "Битва с Драконом Края накоце-то доступна всем желающим. В процессе балансировки ванильного босса под профессии и расы было принято самое простое решение — на сервере они недоступны.\nПервую победу над Драконом, еще во время тестирования, <a href=\"https://forum.minecraft-galaxy.ru/battle/1461241526\" target=\"_blank\">одержал клан Strom</a>.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/84",
+      "media": {
+        "src": "images/time/когда_все_ждут_теста.jpg",
+        "alt": "Тест Дракона Края",
+        "credit": "by NSAY"
+      }
+    },
+    {
+      "id": "pirate-station",
+      "date": "2016-06-27",
+      "title": "Pirate station",
+      "group": "server",
+      "text": "Первоначальный концепт, предложенный <a href=\"https://forum.minecraft-galaxy.ru/topic/112548\" target=\"_blank\">на общем форуме</a> получил свою реализацию. Только на деле сервер вышел абсолютно пустым и ненужным, ведь закрытая экономика отбивала всякий смысл игры на нем.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/85",
+      "media": {
+        "src": "images/time/Pa4ka.jpg",
+        "alt": "Хардкорный сервер PirateStation",
+        "credit": "by FlightNight"
+      }
+    },
+    {
+      "id": "dragonnest",
+      "date": "2016-08-31",
+      "title": "DragonNest",
+      "group": "server",
+      "text": "Выход из теста с добавление наград за сражение с Драконом Края.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/86",
+      "media": {
+        "src": "images/time/The first Blue Dragon.jpg",
+        "alt": "Первые значимые награды с Дракона Края",
+        "credit": "by Gallant"
+      }
+    },
+    {
+      "id": "ispravlenie-oshibok-2",
+      "date": "2016-08-31",
+      "title": "Исправление ошибок",
+      "group": "update",
+      "text": "<ul>\n<li>Износ батареек</li>\n<li>Интерфейс группы</li>\n<li>Права в зоне города</li>\n<li>Мелкие правки</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/86"
+    },
+    {
+      "id": "hellouin-4",
+      "date": "2016-10-30",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Дракула и его помощники вторглись в наш мир, чтобы украсть все конфеты. Из наград: арбалет и улучшенная версия носильщика.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/87",
+      "media": {
+        "src": "images/time/Dhto0NeRQm.png",
+        "alt": "Дракула"
+      }
+    },
+    {
+      "id": "osennee-obnovlenie-3",
+      "date": "2016-10-30",
+      "title": "Осеннее обновление",
+      "group": "update",
+      "text": "Анонс объеденения серверов в группы и доработки крепостей.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/88"
+    },
+    {
+      "id": "novyy-god-6",
+      "date": "2016-12-29",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Ледяные големы возвращаются, на этот раз со снежинками и ледяными дубинками в качестве наград.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/89",
+      "media": {
+        "src": "https://www.youtube.com/watch?v=gVJXzKtCkZA",
+        "alt": "Типичная осада после ввода снежинок"
+      }
+    },
+    {
+      "id": "survival",
+      "date": "2016-12-29",
+      "title": "Survival",
+      "group": "server",
+      "text": "Появилась первая группа серверов, включившая в себя Guest и Nano.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/91"
+    },
+    {
+      "id": "vozhd-ogrov",
+      "date": "2017-03-16",
+      "title": "Вождь огров",
+      "group": "update",
+      "text": "Добавили второго регулярного мирового босса и новую расу Орк, завязанную на наградах босса.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/92",
+      "media": {
+        "src": "images/time/hy7ldy4N8v.png",
+        "alt": "Вождь огров"
+      }
+    },
+    {
+      "id": "uluchshenie-broni",
+      "date": "2017-05-15",
+      "title": "Улучшение брони",
+      "group": "update",
+      "text": "Аналогично препаратам, давно ожидаемый и обсуждаемый аналог зачарования из ванильного майнкрафта наконец-то вышел и снова привнес большие изменения на полях сражений.\nОдновременно с новой механикой это так же довольно успешная попытка оживить мертворожденный Pirate Station за счет нового ресурса. \nВместе с зачарование были добавлены и новые награды за удержание крепости и изменена система пожертвований в пользу отказа от Premium очков и добавлением еще одной привелегии Platinum.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/93"
+    },
+    {
+      "id": "ispravlenie-oshibok-3",
+      "date": "2017-09-01",
+      "title": "Исправление ошибок",
+      "group": "update",
+      "text": "Черный торговец, золотые зажимы, наборы материалов, многострадальное изменение Gold магазина.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/94"
+    },
+    {
+      "id": "dyup-2",
+      "date": "2017-09-01",
+      "title": "Дюп",
+      "group": "milestone",
+      "text": "Добавление в Gold магазин возможности купить за раз больше одно предмета порадило новый массовый дюп с последующим откатом и гемороем для разработчиков."
+    },
+    {
+      "id": "komfortnaya-igra",
+      "date": "2017-10-14",
+      "title": "Комфортная игра",
+      "group": "update",
+      "text": "Инструменты моделирования, снижение прочности обсидиановых кирок, крепостные сундуки.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/97"
+    },
+    {
+      "id": "hellouin-5",
+      "date": "2017-10-31",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Нападение Жнецов с наградами в виде модулей улучшения, посохами скелетов. Именно в этот праздник продавался тематический аналог гварда — клоун.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/98",
+      "media": {
+        "src": "images/time/Gangsters.jpg",
+        "alt": "Клоуны",
+        "credit": "by The_Aquamarine"
+      }
+    },
+    {
+      "id": "optimizaciya-igry",
+      "date": "2017-11-30",
+      "title": "Оптимизация игры",
+      "group": "update",
+      "text": "Проведен тотальный даунгрейд, в рамках приличия, моделей, где это только можно было сделать, чтобы повысить производительность игры при больших скоплениях игроков. Обновление включало в себя анонс ежедневной крепости на Zeus.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/99"
+    },
+    {
+      "id": "novyy-god-7",
+      "date": "2017-12-30",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Формирования окончательного вида новогоднего события — Ледяное царство. Переход к повторяющимся ивентам с небольшими улучшениями и доработками без изменения основной истории.\nДобавлены новые саммоны — Снежный Волк и Ледяной Слизень, способные полноценноподдерживать владельца в бою, нанося урон противникам.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/100",
+      "media": {
+        "src": "images/time/HappyNewYear MCGL Alliance.jpg",
+        "alt": "Новый год",
+        "credit": "by Alex_Davidson"
+      }
+    },
+    {
+      "id": "krepost-zeus",
+      "date": "2018-01-16",
+      "title": "Крепость Zeus",
+      "group": "update",
+      "text": "Добавлена анонсированная ранее крепость на Zeus, которая так и не найдет своего места в реалях стандартных крепостей.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/101",
+      "media": {
+        "src": "images/time/Огры победили.jpg",
+        "alt": "Крепость Zeus",
+        "credit": "by Lama"
+      }
+    },
+    {
+      "id": "advance",
+      "date": "2018-02-12",
+      "title": "Advance",
+      "group": "server",
+      "text": "Новая связка серверов, включающая в себя Zeus, Monkey, Miner и LBP.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/102"
+    },
+    {
+      "id": "den-zaschitnika-otechestva",
+      "date": "2018-02-23",
+      "title": "День Защитника Отечества",
+      "group": "event",
+      "text": "В Gold магазине, как и в прошлом году, бесплатно выдавались 3D украшения: вертолеты, солдатики и такни, но теперь с механикой сражения по принципу камень-ножницы-бумага.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/103",
+      "media": {
+        "src": "images/time/-fps.jpg",
+        "alt": "Оккупация рынка",
+        "credit": "by -Envy-"
+      }
+    },
+    {
+      "id": "novaya-krepost-clans",
+      "date": "2018-03-02",
+      "title": "Новая крепость Clans",
+      "group": "update",
+      "text": "Давно анонсировання замена устаревшей крепости на более вместительную с новыми механиками.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/104",
+      "media": {
+        "src": "images/time/прапр.jpg",
+        "alt": "Новая крепость Clans",
+        "credit": "by Pepas"
+      }
+    },
+    {
+      "id": "_8-marta-5",
+      "date": "2018-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "К русалкам добавлены кинжалы и диадемы."
+    },
+    {
+      "id": "mini-igry",
+      "date": "2018-05-01",
+      "title": "Мини игры",
+      "group": "update",
+      "text": "Не смотря на спорное решение о создании миниигр в реалях малого онлайна, открытие сервера дало большой толчок в развитии проекта, ведь помимо простого развлечение это простор для разработчиков в будущих идеях и реализациях.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/106"
+    },
+    {
+      "id": "novye-bloki-2",
+      "date": "2018-06-01",
+      "title": "Новые блоки",
+      "group": "update",
+      "text": "Новые строительные блоки.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/107",
+      "media": {
+        "src": "images/time/4g1GcN9RHT.png",
+        "alt": "Новые блоки"
+      }
+    },
+    {
+      "id": "logovo-drakona",
+      "date": "2018-06-15",
+      "title": "Логово Дракона",
+      "group": "change",
+      "text": "Постоянный абьюз старой арены для прохождения волн требовал обновленния, им занимался игрок <a href=\"https://forum.minecraft-galaxy.ru/profilemain/393535\" target=\"_blank\">Reinforced</a>.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/108",
+      "media": {
+        "src": "images/time/rJu8CbbitQ.png",
+        "alt": "Логово Дракона"
+      }
+    },
+    {
+      "id": "nagrady-za-miniigry",
+      "date": "2018-07-30",
+      "title": "Награды за миниигры",
+      "group": "update",
+      "text": "Добавление системных игр и наград за них в виде валюты, появление системы сезонов, НПС Торговца трофеями и обмена голд на новую валюту.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/109"
+    },
+    {
+      "id": "dyup-3",
+      "date": "2018-07-30",
+      "title": "Дюп",
+      "group": "milestone",
+      "text": "Новоиспеченная функция обмена голд на валюту миниигр имела уязвимость типа overflow, что спровоцировало еще один массовый дюп и долгое решение проблем.",
+      "media": {
+        "src": "images/time/DlNDGEpSGZ.png",
+        "alt": "Рынок во время дюпа"
+      }
+    },
+    {
+      "id": "reklama",
+      "date": "2018-10-11",
+      "title": "Реклама",
+      "group": "update",
+      "text": "Попытки улучшения первого входа, закупки рекламы. С обновление появился новый режим миниигр.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/110"
+    },
+    {
+      "id": "hellouin-6",
+      "date": "2018-10-30",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Продолжение идеи циклических праздничный событий. Новая механика в виде системы топа с уникальными призами. Награды основного квеста: огненный клинок и тыквенная броня.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/111",
+      "media": {
+        "src": "images/time/Обнова_прийди.jpg",
+        "alt": "Хэллоуин",
+        "credit": "by InVaLiD"
+      }
+    },
+    {
+      "id": "novyy-god-8",
+      "date": "2018-12-31",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Улучшение геймплея предыдущего ивента. Повышение лимитов уровня саммона Снежного Волка, добавление элементов экипировки для саммона.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/111",
+      "media": {
+        "src": "https://www.youtube.com/watch?v=dQpyOgdTCRI",
+        "alt": "Спидран новогоднего босса"
+      }
+    },
+    {
+      "id": "pak-dopolneniy",
+      "date": "2019-02-04",
+      "title": "Пак дополнений",
+      "group": "update",
+      "text": "Новый тип переодический обновлений. Сбор идей и хотелок игроков с последующим отбором и реализаций.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/113"
+    },
+    {
+      "id": "_8-marta-6",
+      "date": "2019-03-08",
+      "title": "8 Марта",
+      "group": "event",
+      "text": "Повторение предыдущего."
+    },
+    {
+      "id": "novyy-spavn-mobov",
+      "date": "2019-05-14",
+      "title": "Новый спавн мобов",
+      "group": "update",
+      "text": "Изменение многострадальноего алгоритма спавна злых сущностей. Фактический нерф стурктуры спавнера. \nПомимо изменения алгоритма были добавлены фермерские угодья для упрощения поиска некоторых монстров и животных, создан публичный <a href=\"https://t.me/mcgldev\" target=\"_blank\">телеграм канал</a> для анонсов и информации о процессе разработки.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/115"
+    },
+    {
+      "id": "pak-dopolneniy-2",
+      "date": "2019-08-27",
+      "title": "Пак дополнений",
+      "group": "update",
+      "text": "Продолжение реализации идей от игроков.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/115"
+    },
+    {
+      "id": "hellouin-7",
+      "date": "2019-10-30",
+      "title": "Хэллоуин",
+      "group": "event",
+      "text": "Добавили несколько новых наград, новая механика со сбором конфет в корзинках, шуточные надгробия на месте смерти игроков.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/117",
+      "media": {
+        "src": "images/time/Rest in Pepperoni.jpg",
+        "alt": "Могилы",
+        "credit": "by ma9k1408"
+      }
+    },
+    {
+      "id": "novyy-god-9",
+      "date": "2019-12-31",
+      "title": "Новый Год",
+      "group": "event",
+      "text": "Две новые миниигры: сбор ёлок и расшифровка рукописей, система достижений с личными и общими зачетами.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/118",
+      "media": {
+        "src": "images/time/Holiday greetings.jpg",
+        "alt": "Новый Год",
+        "credit": "by TheLos"
+      }
+    },
+    {
+      "id": "den-zaschitnika-otechestva-2",
+      "date": "2020-02-23",
+      "title": "День Защитника Отечества",
+      "group": "event",
+      "text": "Возможность управлять танками.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/119"
+    },
+    {
+      "id": "test-proizvodstvo",
+      "date": "2020-05-22",
+      "title": "Тест Производство",
+      "group": "update",
+      "text": "Углубление индустриальной части проекта, добавление фундамента производства, первых инструментов автоматизации фарма. \nПока только на Pirat Station.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/120",
+      "media": {
+        "src": "images/time/5GOpogNMAJ.png",
+        "alt": "С завода на завод"
+      }
+    },
+    {
+      "id": "obnovlenie-proizvodstva",
+      "date": "2020-07-12",
+      "title": "Обновление производства",
+      "group": "update",
+      "text": "Релиз производства со всеми вытекающими.\nИз важных изменений:\n<ul>\n<li>Новая генерация руды с защитой от x-ray</li>\n<li>Обновление крепости на сервере Team</li>\n<li>Интеграция дискорда</li>\n</ul>",
+      "url": "https://forum.minecraft-galaxy.ru/blog/120",
+      "media": {
+        "src": "images/time/Xmf94eXiJG.png",
+        "alt": "Новая генерация руды"
+      }
+    },
+    {
+      "id": "pak-dopolneniy-3",
+      "date": "2020-10-16",
+      "title": "Пак дополнений",
+      "group": "update",
+      "text": "Продолжение реализации идей от игроков.",
+      "url": "https://forum.minecraft-galaxy.ru/blog/123"
+    }
+  ]
+}
