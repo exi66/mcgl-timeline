@@ -1,5 +1,5 @@
 /** Public links of the slides: `#<group>-<id>`, `#period-<id>`; the title slide has no hash. */
-import type { Slide } from '@/lib/timeline';
+import type { Slide } from '@/lib/schema';
 
 export function hashOf(slide: Slide) {
   if ('group' in slide) return `#${slide.group}-${slide.id}`;

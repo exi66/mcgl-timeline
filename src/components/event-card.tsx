@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import DOMPurify from 'dompurify';
 import { useTranslation } from 'react-i18next';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import type { Slide, TimelineData } from '@/lib/timeline';
+import type { Slide, TimelineData } from '@/lib/schema';
 import { cn } from '@/lib/utils';
 import { Hint } from '@/components/hint';
 

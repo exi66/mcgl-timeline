@@ -15,7 +15,7 @@ Check every change with `pnpm lint && pnpm format:check && pnpm typecheck && pnp
 ## Data
 
 - `src/data/timeline.json` is the only source of the events (the old Google sheet is no longer read). Its format is the
-  strict zod schema in `src/lib/timeline.ts`; `test/timeline.test.ts` checks ids, order, ranges and images.
+  strict zod schema in `src/lib/schema.ts`; `test/timeline.test.ts` checks ids, order, ranges and images.
 - `id` is part of the public link (`#<group>-<id>`, `lib/links.ts`; old `#event-<id>` links still open): never change
   existing ones.
 - `periods` are drawn as bands behind the lanes; `group` of an event is a key of `groups` (the lane: title and colour, content and not UI text). Group ids are part of the
@@ -23,9 +23,12 @@ Check every change with `pnpm lint && pnpm format:check && pnpm typecheck && pnp
 
 ## View
 
-- Own timeline, no library: `timeline-view.tsx` (axis, lanes, zoom, pan), `event-card.tsx` (only the selected event is
-  in the DOM), `event-search.tsx`. The timeline has a fixed height and never scrolls vertically: `shareRows` divides
-  the rows between lanes, `packLane` cuts flags short when rows run out, so they rearrange on zoom.
+- Own timeline, no library, in `src/components/timeline/`: `timeline-view.tsx` only assembles the parts; zoom,
+  gestures and lane layout are the `use-*.ts` hooks; `sidebar`, `periods`, `flags`, `axis` draw. The timeline has a
+  fixed height and never scrolls vertically: `shareRows` divides the rows between lanes, `packLane` (`lib/layout.ts`)
+  cuts flags short when rows run out, so they rearrange on zoom.
+- Above it: `slide-view.tsx` (card and arrows; only the open slide is in the DOM) and `controls.tsx` (search, home,
+  theme; one menu on phones). `App.tsx` holds what they share; the data comes from `lib/data.ts`.
 - shadcn components in `src/components/ui/` are generated: never edit them. Theme parts of `src/index.css` come from
   `@exi/theme`; project CSS goes below them.
 - Hover hints go through `<Hint label>` (`components/hint.tsx`, one shared shadcn tooltip), not the `title` attribute.

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { dataSchema, MIN_FLAG, packLane, shareRows, toMonths } from '../src/lib/timeline';
+import { MIN_FLAG, packLane, shareRows, toMonths } from '../src/lib/layout';
+import { dataSchema } from '../src/lib/schema';
 import raw from '../src/data/timeline.json';
 
 describe('timeline data', () => {

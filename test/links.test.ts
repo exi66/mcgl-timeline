@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { findByHash, hashOf } from '../src/lib/links';
-import { dataSchema, type Slide } from '../src/lib/timeline';
+import { dataSchema, type Slide } from '../src/lib/schema';
 import raw from '../src/data/timeline.json';
 
 describe('links', () => {
