@@ -10,6 +10,15 @@
 - [Демо](https://exi66.github.io/mcgl-timeline/)
 - [Таблица событий](https://docs.google.com/spreadsheets/d/1mNB1OUyZsV59dRhcatl3h0CZpMJFRK2qMRfI9FBTabk/pubhtml)
 
+## Данные
+
+Сайт читает события из [public/data/timeline.json](public/data/timeline.json), а не напрямую из таблицы.
+После правок в таблице обновите файл и закоммитьте его:
+
+```bash
+npm run data
+```
+
 ## Roadmap
 
 | Статус | Задача                                         |
