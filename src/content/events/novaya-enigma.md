@@ -3,7 +3,7 @@ date: 2013-11-13
 group: server
 url: https://forum.minecraft-galaxy.ru/blog/47
 media:
-  src: images/time/spawn.jpg
+  src: images/time/spawn_enigma.jpg
   alt: Новый спавн сервера Enigma
   credit: by Lexa0555
 ---
